@@ -170,16 +170,16 @@
       function onLeave() { if (stack.value) { stack.value.style.setProperty('--ry', '0deg'); stack.value.style.setProperty('--rx', '0deg'); } }
       onMounted(function () {
         if (reduceMotion) return;
-        setTimeout(function () {
-          var t0 = null;
-          function step(ts) {
-            if (!t0) t0 = ts;
-            var p = Math.min((ts - t0) / 1400, 1), e = 1 - Math.pow(1 - p, 4);
-            stats.forEach(function (s, i) { shown[i] = Math.round(s.n * e); });
-            if (p < 1) requestAnimationFrame(step);
-          }
-          requestAnimationFrame(step);
-        }, 650);
+        var t0 = null;
+        function step(ts) {
+          if (t0 === null) t0 = ts;
+          var p = Math.min((ts - t0) / 1400, 1), e = 1 - Math.pow(1 - p, 4);
+          stats.forEach(function (s, i) { shown[i] = Math.round(s.n * e); });
+          if (p < 1) requestAnimationFrame(step);
+        }
+        setTimeout(function () { requestAnimationFrame(step); }, 650);
+        // pengaman bila frame animasi tertahan (mis. tab di latar belakang)
+        setTimeout(function () { t0 = -Infinity; stats.forEach(function (s, i) { shown[i] = s.n; }); }, 2500);
       });
       return {
         stack: stack, stats: stats, shown: shown, onMove: onMove, onLeave: onLeave,

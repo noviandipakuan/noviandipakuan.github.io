@@ -387,6 +387,7 @@
         if (p < 1) requestAnimationFrame(step); else el.textContent = end;
       }
       setTimeout(function () { requestAnimationFrame(step); }, 650);
+      setTimeout(function () { t0 = -Infinity; el.textContent = end; }, 2500); // pengaman bila frame tertahan
     });
   }
 
