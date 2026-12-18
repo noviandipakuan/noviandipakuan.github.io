@@ -1,0 +1,138 @@
+{
+  "_readme": "Metadata per modul, dikunci dengan nama folder di projects/. Urutan di sini = urutan tampil. category: procurement | people | platform | retail | architecture. featured = badge Unggulan, wide = kartu lebar (2 kolom) saat filter 'Semua'. Modul baru yang belum ada di sini tetap tampil (kategori 'platform', ringkasan diambil dari keterangan video demo).",
+  "modules": {
+    "threeway-matching": {
+      "category": "procurement",
+      "featured": true,
+      "wide": true,
+      "name": { "id": "Three-Way Matching", "en": "Three-Way Matching" },
+      "summary": {
+        "id": "Validasi invoice otomatis: Invoice, Purchase Order, dan Good Receipt dicocokkan dengan OCR, lalu invoice yang lolos dibuat langsung di SAP Business One.",
+        "en": "Automated invoice validation: invoices, purchase orders and goods receipts are matched with OCR, and approved invoices are posted straight into SAP Business One."
+      },
+      "tags": ["OCR", "SAP Business One", "Approval Workflow"]
+    },
+    "threeway_android": {
+      "category": "procurement",
+      "featured": true,
+      "name": { "id": "Three-Way Matching Android", "en": "Three-Way Matching Android" },
+      "summary": {
+        "id": "Pendamping mobile Three-Way Matching: review dan approval invoice, foto dokumen untuk OCR, sampai invoice siap dibuat di SAP, langsung dari ponsel.",
+        "en": "The mobile companion to Three-Way Matching: review and approve invoices, capture documents for OCR and send them to SAP, all from a phone."
+      },
+      "tags": ["Vue 3", "Ionic 8", "Capacitor 7", "Android", "OAuth2"]
+    },
+    "single-sign-on": {
+      "category": "platform",
+      "featured": true,
+      "name": { "id": "Single Sign On", "en": "Single Sign-On" },
+      "summary": {
+        "id": "Satu akun untuk semua aplikasi: login terverifikasi ke Active Directory, penyedia OAuth2 untuk aplikasi lain, serta role dan hak akses multi perusahaan.",
+        "en": "One account for every app: Active Directory–backed login, an OAuth2 provider for other applications, and multi-company roles and permissions."
+      },
+      "tags": ["OAuth2", "Active Directory", "LDAP", "Google Workspace"]
+    },
+    "hris": {
+      "category": "people",
+      "featured": true,
+      "wide": true,
+      "name": { "id": "HRIS & Payroll", "en": "HRIS & Payroll" },
+      "summary": {
+        "id": "HRIS menyeluruh: absensi foto dan lokasi, shift, lembur, cuti, sampai payroll, slip gaji, dan PPh 21 metode TER dengan bukti potong 1721-A1 otomatis.",
+        "en": "End-to-end HRIS: photo and location attendance, shifts, overtime and leave through to payroll, payslips and PPh 21 (TER) tax with auto-filled 1721-A1 forms."
+      },
+      "tags": ["Payroll", "PPh 21 TER", "Geo Attendance"]
+    },
+    "learning-training": {
+      "category": "people",
+      "featured": true,
+      "name": { "id": "Learning & Training", "en": "Learning & Training" },
+      "summary": {
+        "id": "Platform training dengan asisten suara: soal dibacakan dan jawaban peserta dikenali dari ucapan, tanpa menyentuh layar. Dilengkapi dashboard dan kalender Google.",
+        "en": "A training platform with a voice assistant that reads questions aloud and recognises spoken answers, hands-free. Includes dashboards and a Google Calendar schedule."
+      },
+      "tags": ["Voice Assistant", "Speech Recognition", "Google Calendar"]
+    },
+    "tender": {
+      "category": "procurement",
+      "name": { "id": "Tender & Award", "en": "Tender & Award" },
+      "summary": {
+        "id": "Tender online dari penawaran vendor dan penilaian skor, saran pemenang otomatis, sampai email hasil tender, lengkap dengan analisa penghematan.",
+        "en": "Online tendering from vendor bids and scoring to automatic winner suggestions and result emails, with savings analytics."
+      },
+      "tags": ["Vendor Scoring", "Analytics", "Email"]
+    },
+    "digital-procurement": {
+      "category": "procurement",
+      "name": { "id": "Digital Procurement", "en": "Digital Procurement" },
+      "summary": {
+        "id": "Purchase Request dialokasikan ke vendor berdasarkan kontrak dan sisa kuota, dengan pemantauan histori harga dan utilisasi kontrak.",
+        "en": "Purchase requests allocated to vendors by contract and remaining quota, with price history and contract utilisation monitoring."
+      },
+      "tags": ["Contracts", "Price Analytics"]
+    },
+    "document-management": {
+      "category": "platform",
+      "name": { "id": "Document Management", "en": "Document Management" },
+      "summary": {
+        "id": "Pengelolaan dokumen dengan persetujuan bertingkat yang dapat diatur, pemantauan masa berlaku, dan level of authority berdasarkan jabatan dan nilai transaksi.",
+        "en": "Document management with configurable multi-level approvals, expiry tracking and a level-of-authority matrix by position and transaction value."
+      },
+      "tags": ["Approval Workflow", "Level of Authority"]
+    },
+    "employee-management": {
+      "category": "people",
+      "name": { "id": "Employee Management", "en": "Employee Management" },
+      "summary": {
+        "id": "Data karyawan tersinkron dari Mekari Talenta, profil lengkap, struktur organisasi yang dipetakan ke OU Active Directory, dan data cabang.",
+        "en": "Employee records synced from Mekari Talenta, complete profiles, an org structure mapped to Active Directory OUs, and branch data."
+      },
+      "tags": ["Mekari Talenta", "Active Directory"]
+    },
+    "antrian": {
+      "category": "retail",
+      "name": { "id": "Sistem Antrian", "en": "Queue Management" },
+      "summary": {
+        "id": "Pelanggan mengambil nomor lewat QR, petugas memanggil dari loket, dan manajemen memantau antrian semua cabang beserta waktu tunggunya.",
+        "en": "Customers take a number by scanning a QR code, staff call them from the counter, and managers monitor every branch and its waiting times."
+      },
+      "tags": ["QR Code", "Live Monitoring", "Analytics"]
+    },
+    "sales-target": {
+      "category": "retail",
+      "name": { "id": "Sales Target Report", "en": "Sales Target Report" },
+      "summary": {
+        "id": "Target dan realisasi penjualan toko per shift dan channel, dari dashboard harian sampai laporan semua cabang yang siap diunduh ke Excel.",
+        "en": "Store sales targets versus actuals by shift and channel, from the daily dashboard to an all-branch report ready for Excel."
+      },
+      "tags": ["Dashboard", "Excel Export"]
+    },
+    "master-data": {
+      "category": "platform",
+      "name": { "id": "Master Data", "en": "Master Data" },
+      "summary": {
+        "id": "Master produk, pelanggan, vendor, dan bank yang tersinkron dengan SAP Business One dan dipakai bersama oleh semua modul.",
+        "en": "Product, customer, vendor and bank master data synced with SAP Business One and shared by every module."
+      },
+      "tags": ["SAP Business One", "Data Sync"]
+    },
+    "financial-master-data": {
+      "category": "procurement",
+      "name": { "id": "Financial Master Data", "en": "Financial Master Data" },
+      "summary": {
+        "id": "Fondasi akuntansi: bagan akun bertingkat, saldo awal, kurs harian yang tersinkron dari SAP Business One, dan periode buku.",
+        "en": "Accounting foundations: a hierarchical chart of accounts, opening balances, daily exchange rates synced from SAP Business One, and fiscal periods."
+      },
+      "tags": ["SAP Business One", "Accounting"]
+    },
+    "integrasi-sistem": {
+      "category": "architecture",
+      "name": { "id": "Arsitektur Integrasi", "en": "Integration Architecture" },
+      "summary": {
+        "id": "Satu portal sebagai pintu masuk, terhubung ke direktori, email, HR, dan ERP.",
+        "en": "One portal as the single front door, connected to directory, email, HR and ERP."
+      },
+      "tags": ["Active Directory", "Google Workspace", "Mekari Talenta", "SAP Business One", "OAuth2"]
+    }
+  }
+}
